@@ -4,6 +4,8 @@ Do brighter places have faster internet? This notebook compares satellite images
 
 ![Light and download speed, colored by city](images/light-vs-speed.png)
 
+Blue is Tokyo ("Smart City" in the notebook) and orange is Tottori ("Developing City").
+
 ## What I found
 
 | | Link between light and download speed (Pearson r) |
@@ -21,7 +23,7 @@ Do brighter places have faster internet? This notebook compares satellite images
 - **Night lights:** VIIRS satellite radiance for Japan, one value per grid point
 - **Internet speed:** Ookla speed test tiles for the four quarters of 2020
 
-After cleaning there are 11,152 grid points, each matched to the speed tile that covers it, or to the nearest tile when none does. The raw files are too big for GitHub, so the notebook shows its saved results but needs those files to run again.
+After cleaning there are 11,152 grid points, each matched to the speed tile that covers it, or to the nearest tile when none does. The raw files are not in this repo, so the notebook shows its saved results but needs those files to run again.
 
 ## Limits
 
